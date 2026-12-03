@@ -1,0 +1,10 @@
+[project]
+name = "trabalho-final"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "ucimlrepo>=0.0.7",
+]
