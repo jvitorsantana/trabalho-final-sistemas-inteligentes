@@ -1,0 +1,15 @@
+distancia,k,f1_media,f1_desvio
+euclidean,1,0.9065,0.0111
+euclidean,3,0.9165,0.009
+euclidean,5,0.9223,0.0064
+euclidean,7,0.9221,0.0072
+euclidean,9,0.9237,0.0094
+euclidean,11,0.9214,0.0095
+euclidean,15,0.9241,0.0092
+manhattan,1,0.92,0.0054
+manhattan,3,0.9357,0.0054
+manhattan,5,0.9379,0.0067
+manhattan,7,0.9361,0.0109
+manhattan,9,0.9362,0.0099
+manhattan,11,0.9352,0.0096
+manhattan,15,0.9354,0.0102
